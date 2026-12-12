@@ -1,6 +1,6 @@
 # 🛡️ Zenith Phishing Incident Response
 
-This project simulates the end-to-end detection, analysis, and response to a phishing email compromise targeting an IT company. It demonstrates skills in email forensics, SIEM analysis, and incident response reporting.
+This project simulates the end-to-end detection, analysis, and response to a phishing email compromise targeting an IT company. It demonstrates skills in email forensics and incident response reporting.
 
 ## Artifacts
 - `Zenith_Phishing_Portfolio_Project.docx` – Full report
@@ -8,13 +8,12 @@ This project simulates the end-to-end detection, analysis, and response to a phi
 - `3_Forwarding_Rules.json` – Inbox rules placed by attacker
 - `11_Phishing_Email.eml` – Raw email
 - `1_IOC_List.csv` – Indicators of Compromise
-- `screenshots/` – Evidence from CyberChef, VirusTotal, Splunk
+- `4_Screenshot.png` – The phishing email as received
 - `MITRE_Mapping.docx` – ATT&CK breakdown
 
 ## Skills Demonstrated
 - Email header and link analysis
-- IOC extraction and log correlation
-- Splunk search simulation
+- IOC extraction
 - MITRE ATT&CK mapping
 - Incident response documentation
 
