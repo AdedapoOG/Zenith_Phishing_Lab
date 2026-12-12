@@ -3,13 +3,12 @@
 This project simulates the end-to-end detection, analysis, and response to a phishing email compromise targeting an IT company. It demonstrates skills in email forensics and incident response reporting.
 
 ## Artifacts
-- `Zenith_Phishing_Portfolio_Project.docx` – Full report
 - `2_Email_Header (1).txt` – Phishing header metadata
 - `3_Forwarding_Rules.json` – Inbox rules placed by attacker
-- `11_Phishing_Email.eml` – Raw email
 - `1_IOC_List.csv` – Indicators of Compromise
+- `12_User_Interview_Notes.txt` – User interview notes
 - `4_Screenshot.png` – The phishing email as received
-- `MITRE_Mapping.docx` – ATT&CK breakdown
+- `10_MITRE_Mapping.docx` – ATT&CK breakdown
 
 ## Skills Demonstrated
 - Email header and link analysis
