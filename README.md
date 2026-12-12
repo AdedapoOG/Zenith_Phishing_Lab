@@ -4,11 +4,10 @@ This project simulates the end-to-end detection, analysis, and response to a phi
 
 ## Artifacts
 - `Zenith_Phishing_Portfolio_Project.docx` – Full report
-- `inbox_rules_log.csv` – Simulated SIEM log data
-- `2_Email_Header.txt` – Phishing header metadata
+- `2_Email_Header (1).txt` – Phishing header metadata
 - `3_Forwarding_Rules.json` – Inbox rules placed by attacker
 - `11_Phishing_Email.eml` – Raw email
-- `IOC_List.csv` – Indicators of Compromise
+- `1_IOC_List.csv` – Indicators of Compromise
 - `screenshots/` – Evidence from CyberChef, VirusTotal, Splunk
 - `MITRE_Mapping.docx` – ATT&CK breakdown
 
@@ -21,8 +20,8 @@ This project simulates the end-to-end detection, analysis, and response to a phi
 
 ## MITRE Techniques
 - T1566.002 – Phishing: Spearphishing Link
-- T1078 – Valid Accounts
 - T1114.003 – Email Collection: Email Forwarding Rule
+- T1564.008 – Hide Artifacts: Email Hiding Rules
 
 ## Summary
 This case study simulates a real-world SOC investigation and is part of my cybersecurity portfolio.
